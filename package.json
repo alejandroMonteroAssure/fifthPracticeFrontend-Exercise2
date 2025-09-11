@@ -1,0 +1,41 @@
+{
+  "name": "fifthpracticefrontend-exercise2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "gulp server",
+    "build": "gulp build",
+    "watch": "gulp watch",
+    "serve": "gulp serve",
+    "dev": "gulp serve"
+    
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alejandroMonteroAssure/fifthPracticeFrontend-Exercise2.git"
+  },
+  "keywords": [],
+  "author": "Ale Montero",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alejandroMonteroAssure/fifthPracticeFrontend-Exercise2/issues"
+  },
+  "homepage": "https://github.com/alejandroMonteroAssure/fifthPracticeFrontend-Exercise2#readme",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "browser-sync": "^3.0.4",
+    "gulp": "^5.0.1",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-inject": "^5.0.5",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-tinify": "^1.0.2",
+    "gulp-uglify": "^3.0.2",
+    "imagemin-pngquant": "^10.0.0",
+    "sass": "^1.92.1"
+  }
+}

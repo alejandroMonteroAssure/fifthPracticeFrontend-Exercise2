@@ -1,0 +1,1 @@
+let total=0,counterElement=document.querySelector(".number p");function setNum(){total<10?counterElement.textContent="0".concat(total):counterElement.textContent=total}function addNum(){total+=1,setNum()}setNum();//# sourceMappingURL=main.js.map
